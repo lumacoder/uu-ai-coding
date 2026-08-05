@@ -1,0 +1,30 @@
+# Ignore everything
+/*
+
+# Except these files & folders
+!/src
+!index.html
+!package.json
+!tailwind.config.js
+!tsconfig.json
+!tsconfig.node.json
+!vite.config.ts
+!.prettierrc
+!README.md
+!prd.md
+!PROJECT_RULES.md
+!AGENTS.md
+!CLAUDE.md
+!UPSTREAM.md
+!/scripts
+!/tests
+!/.github
+!playwright.config.ts
+!vitest.config.ts
+!vercel.json
+!eslint.config.js
+!postcss.config.js
+
+# Ignore generated files. Their producers own the exact output format.
+/src/routeTree.gen.ts
+/src/integrations/supabase/database.types.ts
